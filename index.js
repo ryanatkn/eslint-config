@@ -64,6 +64,8 @@ const unmapped_ts_config = ts.config({
 				'@typescript-eslint/ban-ts-comment': 0,
 				'@typescript-eslint/consistent-generic-constructors': 0, // sometimes cleaner as 'constructor'
 				'@typescript-eslint/consistent-type-definitions': 0, // a type alias has an implicit index signature
+				// `import {type A} from 'x'` erases to `import {} from 'x'`, which still loads 'x'
+				'@typescript-eslint/no-import-type-side-effects': 1,
 				'@typescript-eslint/consistent-type-exports': [
 					1,
 					{fixMixedExportsWithInlineTypeSpecifier: true},
