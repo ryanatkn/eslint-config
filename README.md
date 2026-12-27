@@ -18,7 +18,7 @@ so all redundant rules are omitted.
 
 To distinguish linting problems from type errors visually in your editor,
 all of the rules are set to warn, not error,
-and users are expected run `eslint --max-warnings 0`
+and users are expected to run `eslint --max-warnings 0`
 to treat them as errors when desired, like in CI.
 (my preference is to block CI on all linting problems)
 This works well to get yellow squigglies in text editors for linting problems
@@ -31,12 +31,13 @@ it's likely to reduce cognitive load when reading code.
 
 > ⚠️ Some rules may be annoyingly strict and you should override to your preference.
 > Some rules require tsconfig options like `strictNullChecks`,
-> and more nags go way if you enable `noUncheckedIndexedAccess` and `exactOptionalPropertyTypes`.
-> (I personally don't use these yet, will revisit)
+> and more nags go away if you enable `noUncheckedIndexedAccess` and `exactOptionalPropertyTypes`.
+> (I personally don't use `exactOptionalPropertyTypes` yet, will revisit)
 > Some annoyances are caused by bugs or limitations in the implementations.
 > For example
 > [@typescript-eslint/no-unnecessary-condition](https://typescript-eslint.io/rules/no-unnecessary-condition/)
 > appears to have both bugs and limits, but it also catches many easy-to-make mistakes.
+> (it's off here)
 > If anything is too cumbersome or lax for your taste,
 > see below for the simple way to change the global rules,
 > and maybe hop on [Discord](https://discord.gg/YU5tyeK72X) to discuss.
@@ -49,7 +50,7 @@ and [Svelte](https://github.com/sveltejs/eslint-plugin-svelte) plugins
 via npm (here's [the package on npm](https://www.npmjs.com/package/@ryanatkn/eslint-config)):
 
 ```bash
-npm i -D eslint \
+npm i -D eslint@9 \
          typescript-eslint \
          eslint-plugin-svelte \
          @ryanatkn/eslint-config
@@ -85,7 +86,7 @@ Because it doesn't use errors, this feels clearer, but you can use whichever you
 Using numbers also makes it easy to distinguish this config's rules from the configs extended
 from `eslint`, `typescript-eslint`, and `eslint-plugin-svelte` when inspecting the data.
 
-> ⚠️ The dependencies do not provide appear to provide typed rules,
+> ⚠️ The dependencies do not appear to provide typed rules,
 > but missing rules do throw errors at runtime.
 
 ## Features
