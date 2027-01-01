@@ -3,7 +3,7 @@
 > an [ESLint](https://eslint.org/) config for TypeScript and Svelte
 
 ```bash
-npm i -D @ryanatkn/eslint-config # node >=22.11
+npm i -D @ryanatkn/eslint-config # node >=22.13
 ```
 
 I use this [ESLint](https://github.com/eslint/eslint/)
@@ -50,7 +50,7 @@ and [Svelte](https://github.com/sveltejs/eslint-plugin-svelte) plugins
 via npm (here's [the package on npm](https://www.npmjs.com/package/@ryanatkn/eslint-config)):
 
 ```bash
-npm i -D eslint@9 \
+npm i -D eslint@10 \
          typescript-eslint \
          eslint-plugin-svelte \
          @ryanatkn/eslint-config

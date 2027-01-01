@@ -88,6 +88,7 @@ const unmapped_ts_config = ts.config({
 				'@typescript-eslint/no-misused-promises': [1, {checksVoidReturn: false}],
 				'@typescript-eslint/no-non-null-assertion': 0,
 				'@typescript-eslint/no-unnecessary-condition': 0, // footgun - strips defensive checks on values whose runtime types (parsed JSON, DOM APIs, CSP strings) outrun TS's view
+				'@typescript-eslint/no-unnecessary-type-annotations': 0, // a stated type is deliberate - a changed return type then fails where it's used
 				'@typescript-eslint/no-unnecessary-type-parameters': 0, // TODO revisit - https://typescript-eslint.io/rules/no-unnecessary-type-parameters/
 				'@typescript-eslint/no-unsafe-argument': 0,
 				'@typescript-eslint/no-unsafe-assignment': 0,
